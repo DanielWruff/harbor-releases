@@ -1,0 +1,11 @@
+{
+  "version": "1.0.6",
+  "notes": "Harbor now shows the running version on the lock screen, in the sidebar, and in Settings > About. After a signed update is found it downloads in the background and stays on the current version until you click Restart to update. That closes Harbor, runs the installer, and opens the new version. Quitting on its own does not install it. The first launch of a newer version says which version it updated from.",
+  "pub_date": "2026-12-10T18:20:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFE0MkZXbUpuNmZYSGN2L2dYL3ExMERnbnVNTzhUUUZSTG9aeVF5bW9USzlOd0d4cytOTlowdldld2E4cGJkeFpkbE0rQU5OT1pLcldqcWJURDJDbXBkVkZkbm5vUFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI2NTUzCWZpbGU6SGFyYm9yXzEuMC42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNgpBRnFURlUxNk45YVZRNURUMjlpQkRQdFNyeDFRSXl5WG9CK2NCNkdjMlZtQ0syampEUVVGTnRkZlV2dHFwOEVPSCtHY1VLUzJwQ1dma1dJM2V6L2JBQT09Cg==",
+      "url": "https://github.com/DanielWruff/harbor-releases/releases/download/v1.0.6/Harbor_1.0.6_x64-setup.exe"
+    }
+  }
+}
