@@ -1,0 +1,11 @@
+{
+  "version": "1.0.5",
+  "notes": "Fixes a black window after auto-lock. The lock screen no longer fades in behind full-window blur, which WebView2 painted as solid black, and locking switches to the lock screen before keys are cleared. A missing vault opens first-run setup. An existing vault opens the lock screen, including after idle lock and on the next launch. The desktop app does not register the PWA service worker and drops a stale WebView cache at startup. If the window still does not render, Harbor shows a recovery message and writes it to harbor.log. The PWA shell cache is versioned and revalidated so an update cannot leave a blank page.",
+  "pub_date": "2026-12-10T09:21:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFE0MkZXbUpuNlJnU0twK2s2bE9MdzIxMjdMcDJlWk1HQnVSV3IxbnRRVTVoQ3NDcDRUNWRGYmpRZTk3Q29oWmF5ZEg2a0JicldVd2lzUWVmTTFHTFh5NmVZTzYzSndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk0NDI4CWZpbGU6SGFyYm9yXzEuMC41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpGbTViRDA3eFBOSVFkbFBLVDBmelFEdWk4NTBSSGpNMFNaOFlQMmg0R2lKVlVoTlJZVG8vbUdnQ1BYWVZUZ1Y2Wm1wVTd6ZmNzNGNFbmNQTzhEYThEZz09Cg==",
+      "url": "https://github.com/DanielWruff/harbor-releases/releases/download/v1.0.5/Harbor_1.0.5_x64-setup.exe"
+    }
+  }
+}
