@@ -13,6 +13,10 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      # This repo is SHA-256. checkout@v4 runs plain `git init`, which
+      # creates a SHA-1 repo unless git's default hash is overridden.
+      GIT_DEFAULT_HASH: sha256
     steps:
       - uses: actions/checkout@v4
       - name: Resolve version
